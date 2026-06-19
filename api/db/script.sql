@@ -9,3 +9,4 @@ PRIMARY KEY (cod_produto)
 );
 INSERT INTO produtos VALUE (0, &#39;Iphone 15&#39;, 14500);
 INSERT INTO produtos VALUE (0, &#39;Playstation 5&#39;, 6000);
+INSERT INTO produtos VALUE (0, &#39;Samsung Galaxy 18&#39;, 9500);
